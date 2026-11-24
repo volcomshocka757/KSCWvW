@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261123-205544-a8k1",
+      "title": "Galthar Oneclaw",
+      "commanders": [
+        "Galthar Oneclaw"
+      ],
+      "guild": {
+        "id": "D15047FD-2FA8-EF11-81AB-F50023EE1BF3",
+        "name": "K S C Legionaires",
+        "tag": "KSC"
+      },
+      "dateStart": "2026-11-24T01:55:44.000Z",
+      "dateEnd": "2026-11-24T03:29:02.569Z",
+      "dateLabel": "11/23/2026, 8:55:44 PM - 11/23/2026, 10:29:02 PM",
+      "url": "https://volcomshocka757.github.io/KSCWvW/?report=20261123-205544-a8k1",
+      "publishedBy": "volcomshocka757",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 21,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 14
+      }
+    },
+    {
       "id": "20261120-141622-ys7q",
       "title": "Cole Eris",
       "commanders": [
