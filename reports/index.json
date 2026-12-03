@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261201-143956-9zv7",
+      "title": "Cole Eris",
+      "commanders": [
+        "Cole Eris"
+      ],
+      "guild": {
+        "id": "788A5115-7B02-EC11-81B2-A840610878B3",
+        "name": "Knights Of The Silver Challice",
+        "tag": "KSC"
+      },
+      "dateStart": "2026-12-01T19:39:56.000Z",
+      "dateEnd": "2026-12-01T20:59:40.569Z",
+      "dateLabel": "12/1/2026, 2:39:56 PM - 12/1/2026, 3:59:40 PM",
+      "url": "https://volcomshocka757.github.io/KSCWvW/?report=20261201-143956-9zv7",
+      "publishedBy": "volcomshocka757",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 17,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 3,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 5
+      }
+    },
     {
       "id": "20261123-205544-a8k1",
       "title": "Galthar Oneclaw",
