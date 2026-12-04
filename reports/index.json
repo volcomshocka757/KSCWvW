@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261204-144716-fo0j",
+      "title": "Cole Eris",
+      "commanders": [
+        "Cole Eris"
+      ],
+      "guild": {
+        "id": "788A5115-7B02-EC11-81B2-A840610878B3",
+        "name": "Knights Of The Silver Challice",
+        "tag": "KSC"
+      },
+      "dateStart": "2026-12-04T19:47:16.000Z",
+      "dateEnd": "2026-12-04T21:00:57.047Z",
+      "dateLabel": "12/4/2026, 2:47:16 PM - 12/4/2026, 4:00:57 PM",
+      "url": "https://volcomshocka757.github.io/KSCWvW/?report=20261204-144716-fo0j",
+      "publishedBy": "volcomshocka757",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 15,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 5
+      }
+    },
+    {
       "id": "20261202-143522-gryn",
       "title": "Vodral",
       "commanders": [
